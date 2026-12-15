@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T17:28:09.054012+00:00",
+    "stats": {
+      "total": 36,
+      "embodied": 22,
+      "llm_agent": 14
+    },
+    "file": "data/papers/2026-12-15.json"
+  },
+  {
     "date": "2026-12-14",
     "generated_at": "2026-12-14T11:24:43.247052+00:00",
     "stats": {
@@ -288,15 +298,5 @@
       "llm_agent": 15
     },
     "file": "data/papers/2026-11-15.json"
-  },
-  {
-    "date": "2026-11-14",
-    "generated_at": "2026-11-14T03:55:44.682191+00:00",
-    "stats": {
-      "total": 36,
-      "embodied": 21,
-      "llm_agent": 15
-    },
-    "file": "data/papers/2026-11-14.json"
   }
 ]
