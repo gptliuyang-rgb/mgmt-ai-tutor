@@ -1,490 +1,965 @@
 {
-  "generated_at": "2026-12-28T03:47:53.821808+00:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T05:11:57.804256+00:00",
+  "date": "2026-12-29",
   "stats": {
-    "total": 20,
-    "embodied": 10,
-    "llm_agent": 10
+    "total": 36,
+    "embodied": 16,
+    "llm_agent": 20
   },
   "papers": [
     {
-      "paper_id": "2604.00001v1",
-      "title": "World-Model Guided Policy Learning Variant 1",
+      "paper_id": "2612.43553v1",
+      "title": "Beyond Oracle Headroom: Evaluating Context Selection in Tabular Foundation Models",
       "authors": [
-        "Alice Chen",
-        "Bo Wang"
+        "Hongyi Wu"
       ],
       "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "How much can a tabular foundation model gain by choosing a different context for each query? On five development datasets, an oracle with access to query labels reduced log loss by 0.318 nats on average by choosing among sixteen contexts, relative to the mean loss of three reference candidates. We tested what selectors could recover without query labels across four TabPFN and TabICL backbones. Before inference, a geometric selector improved on a fixed reference more often than random choice on ten held-out datasets but chose the same rule for 99.22% of queries. We found no clear gain over applying that rule to every query. A learned router's apparent gain from query-specific features did not replicate on twelve further datasets. After inference, selecting the most central prediction reduced mean loss relative to a single-context baseline, yet increased loss on 54.71% of queries in a supplementary analysis. Selection by centrality and averaging the same predictions were equivalent within prespecified margins in classification at 3,072, 16,384, and 65,536 support rows ($\\pm0.01$ nats) and in regression at 1,024, 4,096, and 16,384 rows (2% of the mean continuous ranked probability score for averaging). In a post hoc comparison, a learned selector that beat the average of a mixed bank on three backbones showed no clear advantage over averaging just its eight stratified random contexts. With complete support rows and synthetically masked queries, retaining only features observed for each query reduced log loss by 0.051 nats relative to full support. On thirteen naturally incomplete datasets, simpler methods met the non-inferiority criterion on both backbones tested.",
+      "summary_sentence": "How much can a tabular foundation model gain by choosing a different context for each query? On five development datasets, an oracle with access to query labels reduced log loss by 0.318 nats on average by choosing among sixteen contexts, relative to the mean…",
+      "method_summary": "方法总结：How much can a tabular foundation model gain by choosing a different context for each query? On five development datasets, an oracle with access to query labels reduced log loss by 0.318 nats on average by choosing among sixteen contexts, relative to the mean…",
+      "conclusion_summary": "结论总结：How much can a tabular foundation model gain by choosing a different context for each query? On five development datasets, an oracle with access to query labels reduced log loss by 0.318 nats on average by choosing among sixteen contexts, relative to the mean…",
+      "published_at": "2026-12-27T13:37:24Z",
+      "updated_at": "2026-12-27T13:37:24Z",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.LG"
       ],
       "module": "embodied",
       "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00001v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00001v1",
+      "abs_url": "http://arxiv.org/abs/2612.43553v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43553v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00002v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 2",
+      "paper_id": "2612.43551v1",
+      "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
       "authors": [
-        "David Li",
-        "Emma Zhou"
+        "Zikang Yu",
+        "Jiahai Wang",
+        "Jinbiao Chen",
+        "Zhanhong Fang",
+        "Junyi Luo",
+        "Yi Chen"
       ],
       "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities due to negative transfer. While model merging offers a retraining-free alternative to synthesize a unified generalist from diverse experts, existing methods rely on fixed merging rules that are ill-suited to perturbation-sensitive NCO models and single-role populations that may lose task-specific capabilities. To address this, we propose Large Language Model (LLM)-Empowered Co-Evolutionary Model Merging (CEMM), a framework that co-evolves merging algorithms and source models. For algorithm evolution, CEMM uses LLMs to generate merging programs tailored to evolving NCO models and selects them according to their task-wise marginal contributions. For model evolution, CEMM uses task-wise NCO objectives to maintain a dual-role population, preserving specialized capabilities while continuously improving the generalist. Experiments on five representative VRP variants across two NCO backbones demonstrate that CEMM outperforms multi-task learning, model-merging baselines, and even several task-specific experts. When combined with ensemble inference, its performance can be further enhanced. Code is available at https://github.com/yuzikang0/CEMM.",
+      "summary_sentence": "Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities due to negative transfer. While model merging of…",
+      "method_summary": "方法总结：Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities due to negative transfer. While model merging of…",
+      "conclusion_summary": "结论总结：Neural Combinatorial Optimization (NCO) for multi-task Vehicle Routing Problems (VRPs) often struggles to balance specialization and generalization, as multi-task learning may sacrifice specialized capabilities due to negative transfer. While model merging of…",
+      "published_at": "2026-12-27T13:36:24Z",
+      "updated_at": "2026-12-27T13:36:24Z",
+      "categories": [
+        "cs.NE",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43551v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43551v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43546v1",
+      "title": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
+      "authors": [
+        "Yulian Wu",
+        "Vincent Y. F. Tan",
+        "Xuchuang Wang"
+      ],
+      "affiliations": [],
+      "summary": "We study stochastic multi-armed and linear bandits with heavy-tailed rewards under quantum access. The learner chooses one action at a time and accesses a quantum procedure representing that action's reward distribution, which it can run forwards and backwards to estimate the expected reward. Assume that the reward $Y_a$ associated with each action $a$ satisfies $\\mathbb{E}|Y_a|^{1+α}\\le 1$, where $α\\in(0,1]$. For $K$ arms and a budget of $T$ oracle queries, with $T$ at least a constant multiple of $K$, we achieve regret $\\widetilde O\\!\\left(K^{2α/(1+α)}T^{(1-α)/(1+α)}\\right)$ and prove a lower bound matching up to logarithmic factors. This improves the linear dependence on $K$ in Wu et al. (2023) whenever $α<1$. For $d$-dimensional linear bandits with $T\\ge d$, we obtain the same exponent in $T$, with dimension dependence $d^{1/2+α/(1+α)}$ for finite action sets and $d^{1/2+2α/(1+α)}$ for general compact action sets. The finite-action bound depends only logarithmically on the number of actions; the compact-action result assumes access to routines for experimental design and linear optimization. These results improve the quadratic dimension dependence of Wu et al. (2023) over their established range $α\\in[1/3,1]$ and extend regret guarantees to the full range $α\\in(0,1]$. The improvements come from jointly allocating estimation queries across actions and reconstructing linear rewards from a small set of representative actions. We also establish worst-case lower bounds for linear bandits and extend the analysis to bounded central moments. Numerical simulations illustrate the theoretical trade-offs.",
+      "summary_sentence": "We study stochastic multi-armed and linear bandits with heavy-tailed rewards under quantum access. The learner chooses one action at a time and accesses a quantum procedure representing that action's reward distribution, which it can run forwards and backward…",
+      "method_summary": "方法总结：We study stochastic multi-armed and linear bandits with heavy-tailed rewards under quantum access. The learner chooses one action at a time and accesses a quantum procedure representing that action's reward distribution, which it can run forwards and backward…",
+      "conclusion_summary": "结论总结：We study stochastic multi-armed and linear bandits with heavy-tailed rewards under quantum access. The learner chooses one action at a time and accesses a quantum procedure representing that action's reward distribution, which it can run forwards and backward…",
+      "published_at": "2026-12-27T13:31:50Z",
+      "updated_at": "2026-12-27T13:31:50Z",
       "categories": [
         "cs.LG",
         "cs.AI"
       ],
-      "module": "llm_agent",
-      "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00002v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00002v1",
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43546v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43546v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00003v1",
-      "title": "World-Model Guided Policy Learning Variant 3",
+      "paper_id": "2612.43545v1",
+      "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
       "authors": [
-        "Alice Chen",
-        "Bo Wang"
+        "Zikang Yu",
+        "Jinbiao Chen",
+        "Jiahai Wang",
+        "Jianpeng Zhou"
       ],
       "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs) to directly generate CO solutions. GRPO derives advantages from rewards normalized within each sampled group, and these advantages largely determine whether sampled solutions are reinforced or suppressed during policy optimization. However, combining feasibility and objective quality into a single reward and normalizing it jointly over feasible and infeasible samples can produce misaligned updates: feasible solutions may receive negative advantages, whereas infeasible ones may receive positive advantages. We propose Feasibility-Aligned Policy Optimization (FAPO), which separates feasible and infeasible samples into two advantage channels. FAPO assigns positive advantages to feasible solutions and negative advantages to infeasible ones, with objective quality and constraint-violation severity controlling their respective magnitudes. For groups with no feasible samples, FAPO further introduces feasible target augmentation, which repairs parseable infeasible outputs into evaluator-verified feasible targets and weights their training losses by structural overlap with the source outputs. Experiments on five NP-hard CO problems using a 7B-parameter LLM show that FAPO improves greedy-decoding feasibility over a matched GRPO baseline on all problems and attains 100\\% empirical feasibility on all five evaluated test sets under Best-of-8 decoding, while maintaining competitive objective quality. Code is available at https://github.com/yuzikang0/FAPO.",
+      "summary_sentence": "In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs) to dire…",
+      "method_summary": "方法总结：In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs) to dire…",
+      "conclusion_summary": "结论总结：In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs) to dire…",
+      "published_at": "2026-12-27T13:26:43Z",
+      "updated_at": "2026-12-27T13:26:43Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43545v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43545v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43538v1",
+      "title": "Sizing Humanoid Actuators from Constraint Activity in Torque-Conditioned Whole-Body Policies",
+      "authors": [
+        "Filippo Luca Ferretti",
+        "Fabio Bergonti",
+        "Melissa Taliani",
+        "Lorenzo Moretti",
+        "Davide Gorbani",
+        "Ines Sorrentino",
+        "Giulio Romualdi"
+      ],
+      "affiliations": [],
+      "summary": "Actuator requirements depend on motions produced by controllers that are often developed after hardware selection. We present a simulation-based sizing workflow using whole-body motion-tracking policies conditioned on per-joint peak-torque ratings. With network weights fixed during evaluation, we measure constraint activity: the fraction of control steps at or near an actuator's torque limit. On a 22-actuator humanoid performing six loaded tasks, similar nominal returns coexist with differences of up to 3.5-fold in ankle constraint activity among the evaluated designs. Marginal sweeps convert this statistic into group-level torque requirements, accompanied by measured speed and power demands. We evaluate the assembled ratings against a chosen pooled activity budget and consolidate them into a 3-rating specification, preserving the as-built number of rating classes. Per-design specialists reproduce the ankle and shoulder-roll selections and agree that the knee remains unresolved under its task-specific budget. Fine-tuning comparisons provide additional control-performance evidence, while separate humanoid and quadruped experiments show that action parameterization also affects demand and performance. The requirements remain conditional on the evaluated policies, task mixture, and activity budget.",
+      "summary_sentence": "Actuator requirements depend on motions produced by controllers that are often developed after hardware selection. We present a simulation-based sizing workflow using whole-body motion-tracking policies conditioned on per-joint peak-torque ratings.",
+      "method_summary": "方法总结：Actuator requirements depend on motions produced by controllers that are often developed after hardware selection. We present a simulation-based sizing workflow using whole-body motion-tracking policies conditioned on per-joint peak-torque ratings.",
+      "conclusion_summary": "结论总结：Actuator requirements depend on motions produced by controllers that are often developed after hardware selection. We present a simulation-based sizing workflow using whole-body motion-tracking policies conditioned on per-joint peak-torque ratings.",
+      "published_at": "2026-12-27T13:20:19Z",
+      "updated_at": "2026-12-27T13:20:19Z",
       "categories": [
         "cs.RO",
+        "eess.SY"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43538v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43538v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43532v1",
+      "title": "FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models",
+      "authors": [
+        "Jiawei Gu",
+        "Yao Li",
+        "Shikun Lyu",
+        "Yuxuan Xiao",
+        "Yanyong Zhang"
+      ],
+      "affiliations": [],
+      "summary": "Force-aware vision-language-action (VLA) models learn contact-rich manipulation from demonstrations, but collecting additional real-world interactions for reinforcement learning (RL) is costly. Training in simulation offers a way to refine these policies, yet discrepancies between simulated and real force feedback hinder transfer. We present FARVLA, a Real2Sim2Real framework that trains a gated residual policy entirely in simulation. We replay real demonstrations in simulation and train domain-specific encoders to predict future real forces and align trends across paired trajectories. A force-conditioned VLA is then adapted using demonstrations from both domains and frozen during residual training. A teacher with access to privileged simulator observations guides the residual policy, which predicts both a pose correction and a continuous weight that controls how strongly to intervene. Across four primary tasks, FARVLA achieves mean success rates of 86.0% in simulation and 72.0% on a real robot, exceeding the strongest baseline, TA-VLA, by 22.5 and 6.0 percentage points, respectively. When we include three additional tasks, FARVLA succeeds in 295 of 350 simulated trials (84.3%) and 247 of 350 real-robot trials (70.6%).",
+      "summary_sentence": "Force-aware vision-language-action (VLA) models learn contact-rich manipulation from demonstrations, but collecting additional real-world interactions for reinforcement learning (RL) is costly. Training in simulation offers a way to refine these policies, yet…",
+      "method_summary": "方法总结：Force-aware vision-language-action (VLA) models learn contact-rich manipulation from demonstrations, but collecting additional real-world interactions for reinforcement learning (RL) is costly. Training in simulation offers a way to refine these policies, yet…",
+      "conclusion_summary": "结论总结：Force-aware vision-language-action (VLA) models learn contact-rich manipulation from demonstrations, but collecting additional real-world interactions for reinforcement learning (RL) is costly. Training in simulation offers a way to refine these policies, yet…",
+      "published_at": "2026-12-27T13:15:58Z",
+      "updated_at": "2026-12-27T13:15:58Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43532v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43532v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43528v1",
+      "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+      "authors": [
+        "Huichan Seo"
+      ],
+      "affiliations": [],
+      "summary": "Language models increasingly plan the actions of robots, including humanoids that work in homes. There, the polite action depends on the country: a gift is usually opened in front of the giver in Germany and put aside in China. We test whether the country changes the action that a model selects for a robot. We collect 142 documented country-norm pairs in five families of etiquette and evaluate seven open-weight models with 7 to 8 billion parameters. We introduce country sensitivity, which measures how well a model's preference ranks countries with a documented norm above other countries (0.5 is chance). It is 0.69 on average when models are asked about a custom, but 0.41 when they select the next action. In 92% of the scenes, a model selects the same action for all 75 countries. Naming the country first in the prompt raises country sensitivity from 0.46 to 0.56 for the one wording tested, but the action still rarely changes. Stating the norm in the prompt raises the share of norm-consistent actions from 54.4% to 92.1%. Evaluations of robot planners should therefore vary the country and report whether the action changes.",
+      "summary_sentence": "Language models increasingly plan the actions of robots, including humanoids that work in homes. There, the polite action depends on the country: a gift is usually opened in front of the giver in Germany and put aside in China.",
+      "method_summary": "方法总结：Language models increasingly plan the actions of robots, including humanoids that work in homes. There, the polite action depends on the country: a gift is usually opened in front of the giver in Germany and put aside in China.",
+      "conclusion_summary": "结论总结：Language models increasingly plan the actions of robots, including humanoids that work in homes. There, the polite action depends on the country: a gift is usually opened in front of the giver in Germany and put aside in China.",
+      "published_at": "2026-12-27T13:09:34Z",
+      "updated_at": "2026-12-27T13:09:34Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.RO"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43528v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43528v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43520v1",
+      "title": "Drift, Computation, and Prediction: Toward an Optimization Foundation for Continual Learning",
+      "authors": [
+        "Yury Demidovich",
+        "Peter Richtárik"
+      ],
+      "affiliations": [],
+      "summary": "Continual learning must choose which observations to retain and how much optimization to perform as their distribution changes. We study both choices in noisy regression with a drifting coefficient and an idealized optimizer: exact ball-proximal calls, whose radius is a step size times the gradient norm. With changing feature covariance and irregular arrivals, a window of recent batches attains the minimax prediction error up to conditioning factors. For isotropic regression we prove bounds that match up to constants when the weights, call counts, and step sizes ignore the labels. The optimal error is a statistical term, set by data age and noise, plus a delay term, set by the step-size bound and the call budget. At a fixed step size, the window needed to attain it depends on whether calls may be skipped. With smaller steps the current batch alone suffices. Below an explicit threshold window further calls can raise the error. Without a step-size bound, one exact call removes the delay. This separates statistical limits from restrictions on the optimizer. Experiments with a small neural network and on rotating MNIST show the same effect of the window outside these assumptions. We count calls, not their computational cost.",
+      "summary_sentence": "Continual learning must choose which observations to retain and how much optimization to perform as their distribution changes. We study both choices in noisy regression with a drifting coefficient and an idealized optimizer: exact ball-proximal calls, whose…",
+      "method_summary": "方法总结：Continual learning must choose which observations to retain and how much optimization to perform as their distribution changes. We study both choices in noisy regression with a drifting coefficient and an idealized optimizer: exact ball-proximal calls, whose…",
+      "conclusion_summary": "结论总结：Continual learning must choose which observations to retain and how much optimization to perform as their distribution changes. We study both choices in noisy regression with a drifting coefficient and an idealized optimizer: exact ball-proximal calls, whose…",
+      "published_at": "2026-12-27T12:50:59Z",
+      "updated_at": "2026-12-27T12:50:59Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43520v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43520v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43513v1",
+      "title": "Koopman-Based Model Predictive Control for Trajectory Tracking of Wheeled Mobile Robots on Slippery Surfaces with Residual Reinforcement Learning",
+      "authors": [
+        "Ashkan Jelodar",
+        "Khalil Alipour",
+        "Bahram Tarvirdizadeh",
+        "Ahmad Kalhor",
+        "Mohammad Ghamari"
+      ],
+      "affiliations": [],
+      "summary": "This paper introduces a data-efficient hybrid framework integrating analytic Koopman modeling, model predictive control (MPC), and residual reinforcement learning (RL) for robust trajectory tracking of wheeled mobile robots (WMRs) on spatially varying slippery surfaces. An analytic bilinear Koopman prior is derived from first-principles kinematics to capture translation-rotation coupling, then refined with a data-driven residual via extended dynamic mode decomposition (EDMD) using trajectories from randomized slip fields. This combined predictor maintains physical interpretability while compensating for modeling errors, facilitating accurate multi-step forecasts in uncertain conditions. The predictor is incorporated into a receding-horizon MPC for constraint-aware baseline control, augmented online by a bounded residual RL policy that targets persistent mismatches. This design enhances sample efficiency and safety relative to pure end-to-end learning, as the MPC provides a dependable nominal trajectory. Simulations across diverse slip conditions demonstrate superior long-horizon prediction accuracy over naive EDMD and improved closed-loop tracking with smoother inputs in challenging scenarios. The method is interpretable, straightforward to deploy, and hardware-transferable, offering practical value for autonomous navigation on low-friction terrains.",
+      "summary_sentence": "This paper introduces a data-efficient hybrid framework integrating analytic Koopman modeling, model predictive control (MPC), and residual reinforcement learning (RL) for robust trajectory tracking of wheeled mobile robots (WMRs) on spatially varying slipper…",
+      "method_summary": "方法总结：This paper introduces a data-efficient hybrid framework integrating analytic Koopman modeling, model predictive control (MPC), and residual reinforcement learning (RL) for robust trajectory tracking of wheeled mobile robots (WMRs) on spatially varying slipper…",
+      "conclusion_summary": "结论总结：This paper introduces a data-efficient hybrid framework integrating analytic Koopman modeling, model predictive control (MPC), and residual reinforcement learning (RL) for robust trajectory tracking of wheeled mobile robots (WMRs) on spatially varying slipper…",
+      "published_at": "2026-12-27T12:39:19Z",
+      "updated_at": "2026-12-27T12:39:19Z",
+      "categories": [
+        "eess.SY",
+        "cs.RO"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43513v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43513v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43510v1",
+      "title": "LEAP: LLM-Empowered Adaptive Portfolio Discovery for Instance-Aware MILP Configuration",
+      "authors": [
+        "Ruohong Liu",
+        "Xuan He",
+        "Yuxin Pan",
+        "Jack Umenberger"
+      ],
+      "affiliations": [],
+      "summary": "We study instance-aware solver configuration for mixed-integer linear programs (MILPs). Modern MILP solvers expose numerous tunable parameters, and different instances within the same problem family can benefit from different configurations. Portfolio-based approaches exploit this variation by discovering a set of complementary configurations in advance and selecting an appropriate configuration from this portfolio for each new instance. However, portfolio discovery requires expensive solver evaluations over large configuration spaces, while conventional configurators primarily rely on numerical performance feedback without directly leveraging solver parameter semantics or problem-family knowledge. To address this limitation, we propose LEAP (LLM-Empowered Adaptive Portfolio Discovery), which integrates semantic guidance into numerical search. An LLM Initializer proposes starting configurations using problem descriptions and parameter semantics, while an LLM Refiner uses portfolio performance and search feedback to adaptively focus or expand a working subspace within a fixed base configuration space, guiding an existing model-based configurator to search for configurations that improve the current portfolio. At deployment, a lightweight GNN selector, with no LLM calls or configuration search, selects the configuration with the lowest predicted solving cost for each incoming instance. Experiments on MILP benchmarks demonstrate solving-time reductions of up to 43.2% and 94.7% over the default SCIP and Gurobi configurations, respectively. Ablations demonstrate the benefits of knowledge-guided initialization and adaptive working-subspace refinement for discovering higher-quality configuration portfolios.",
+      "summary_sentence": "We study instance-aware solver configuration for mixed-integer linear programs (MILPs). Modern MILP solvers expose numerous tunable parameters, and different instances within the same problem family can benefit from different configurations.",
+      "method_summary": "方法总结：We study instance-aware solver configuration for mixed-integer linear programs (MILPs). Modern MILP solvers expose numerous tunable parameters, and different instances within the same problem family can benefit from different configurations.",
+      "conclusion_summary": "结论总结：We study instance-aware solver configuration for mixed-integer linear programs (MILPs). Modern MILP solvers expose numerous tunable parameters, and different instances within the same problem family can benefit from different configurations.",
+      "published_at": "2026-12-27T12:32:16Z",
+      "updated_at": "2026-12-27T12:32:16Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43510v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43510v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43498v1",
+      "title": "Learning to sample: generative models for complex statistical physics systems",
+      "authors": [
+        "Luca Maria Del Bono"
+      ],
+      "affiliations": [],
+      "summary": "Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes. Generative machine learning can complement classical Monte Carlo methods by enabling global proposals that accelerate the exploration of configuration space. This thesis analyzes the application of generative models to sampling and optimization in statistical mechanics from both analytical and numerical perspectives. First, diffusion models are studied in the large-$n$ Gaussian limit of the $O(n)$ model, where the exact score and training dynamics can be derived explicitly. This analysis shows how a form of critical slowing down can arise in the training of neural networks and how suitable architectural choices can mitigate it. The thesis then considers the setting in which equilibrium samples are not available in advance, studying the global annealing procedure (also termed sequential tempering), in which generative models are progressively retrained along an annealing schedule and used to propose global Monte Carlo moves. The procedure is first analyzed for the Curie-Weiss model using a shallow autoregressive architecture, showing that, once the finite training time of the network is taken into account, local moves become essential. These insights are then tested on the NP-hard problem of optimizing three-dimensional Edwards-Anderson spin glasses, where global annealing outperforms simulated annealing at different system sizes, and population annealing on larger system sizes, in terms of wall-clock time. Finally, the thesis introduces the nearest-neighbors neural network architecture, a sparse autoregressive model that exploits the locality of physical interactions. It correctly reproduces the observables of interest while keeping a clear connection between the number of layers and the correlation length of the system.",
+      "summary_sentence": "Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes. Generative machine learning can complement classical Monte Carlo methods by enabling global proposals…",
+      "method_summary": "方法总结：Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes. Generative machine learning can complement classical Monte Carlo methods by enabling global proposals…",
+      "conclusion_summary": "结论总结：Numerical sampling is a central tool in statistical mechanics, but its computational cost can become prohibitive in the presence of rough energy landscapes. Generative machine learning can complement classical Monte Carlo methods by enabling global proposals…",
+      "published_at": "2026-12-27T12:21:58Z",
+      "updated_at": "2026-12-27T12:21:58Z",
+      "categories": [
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech",
+        "cs.AI",
+        "cs.LG",
+        "physics.comp-ph"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43498v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43498v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43488v1",
+      "title": "BOLDFlow: Network-Level Recovery of fMRI Connectivity from EEG via Conditional Flow Matching",
+      "authors": [
+        "Andrea Protani",
+        "Riccardo Taiello",
+        "Paolo Cacace",
+        "Marc Molina Van Den Bosch",
+        "Miguel A. Gonzalez Ballester",
+        "Luigi Serio"
+      ],
+      "affiliations": [],
+      "summary": "Functional connectivity (FC) analyses operate on correlations between regional blood-oxygen-level-dependent (BOLD) signals, but estimating them requires functional magnetic resonance imaging (fMRI). Inferring fMRI-like connectivity from scalp electroencephalography (EEG) could broaden access, yet per-region regressors and joint mean-squared-error decoders collapse toward the conditional mean, discarding the residual cross-region covariance. We present BOLDFlow, which models the conditional distribution of parcellated BOLD activity using conditional flow matching with a learned EEG-conditioned source. Sampled trajectories retain the model's residual cross-region covariance, while repeated draws provide input-conditional ensemble spread without a separate uncertainty head. In subject-disjoint evaluations on two simultaneous in-scanner EEG-fMRI datasets spanning rest and sleep, BOLDFlow improves measured-FC recovery (NeuroBOLT: 0.428 to 0.584; OpenNeuroSleep: 0.340 to 0.528) and temporal correlation (0.272 to 0.326 and 0.151 to 0.212, respectively), and scales to output parcellations with 512 components. The recovered connectomes retain individual-specific and community structure, while ensemble spread attains nominal coverage after single-parameter recalibration.",
+      "summary_sentence": "Functional connectivity (FC) analyses operate on correlations between regional blood-oxygen-level-dependent (BOLD) signals, but estimating them requires functional magnetic resonance imaging (fMRI). Inferring fMRI-like connectivity from scalp electroencephalo…",
+      "method_summary": "方法总结：Functional connectivity (FC) analyses operate on correlations between regional blood-oxygen-level-dependent (BOLD) signals, but estimating them requires functional magnetic resonance imaging (fMRI). Inferring fMRI-like connectivity from scalp electroencephalo…",
+      "conclusion_summary": "结论总结：Functional connectivity (FC) analyses operate on correlations between regional blood-oxygen-level-dependent (BOLD) signals, but estimating them requires functional magnetic resonance imaging (fMRI). Inferring fMRI-like connectivity from scalp electroencephalo…",
+      "published_at": "2026-12-27T12:11:58Z",
+      "updated_at": "2026-12-27T12:11:58Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43488v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43488v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43487v1",
+      "title": "Learning to Correct Attention Output for Key-Value Cache Merging",
+      "authors": [
+        "Yiping Ji",
+        "Jiahao Zhang",
+        "Anton van den Hengel",
+        "Stephen Gould"
+      ],
+      "affiliations": [],
+      "summary": "Merging multiple similar tokens of the key-value (KV) cache into a single slot reduces the memory requirements of large language models and their multimodal counterparts (MLLMs). However, a merged slot represents many tokens, and naively scoring it by its mean key and returning its mean value changes the attention output of the model. Previous work derives exact closed-form corrections of the score and the value when two tokens are merged, but these corrections degrade as more tokens are merged. Starting from these corrections, we improve prior work to better handle multi-token merges. For the score, a small network in each layer adds a learned residual to the closed form, computed from the query, low-order statistics of merged tokens, and a latent code representing the slot's keys. For the value, a slot returns the mean over merged values plus a correction term. This term is a function of the value-key covariance matrix, which is too large to store, and we propose a memory-efficient low-rank approximation of it that a slot can store and update as tokens are merged. On two MLLMs and three long-video question-answering benchmarks, our method is more accurate than every merging and eviction baseline when the cache is reduced to 10% of its size. We further show its effectiveness on LLM benchmarks. Project page: https://metacognitionai.github.io/kv-merge-correction/",
+      "summary_sentence": "Merging multiple similar tokens of the key-value (KV) cache into a single slot reduces the memory requirements of large language models and their multimodal counterparts (MLLMs). However, a merged slot represents many tokens, and naively scoring it by its mea…",
+      "method_summary": "方法总结：Merging multiple similar tokens of the key-value (KV) cache into a single slot reduces the memory requirements of large language models and their multimodal counterparts (MLLMs). However, a merged slot represents many tokens, and naively scoring it by its mea…",
+      "conclusion_summary": "结论总结：Merging multiple similar tokens of the key-value (KV) cache into a single slot reduces the memory requirements of large language models and their multimodal counterparts (MLLMs). However, a merged slot represents many tokens, and naively scoring it by its mea…",
+      "published_at": "2026-12-27T12:11:07Z",
+      "updated_at": "2026-12-27T12:11:07Z",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43487v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43487v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43485v1",
+      "title": "Learning Progressive Frame Compression in Speech Encoders",
+      "authors": [
+        "Hosein Mohebbi",
+        "Grzegorz Chrupała",
+        "Willem Zuidema",
+        "Ivan Titov"
+      ],
+      "affiliations": [],
+      "summary": "Speech encoders process long sequences of audio frames, making inference costly even for relatively small models. Neighbouring frames often carry redundant information, and as representations become contextualised across layers, even initially informative frames may become redundant. We investigate learned frame compression in pretrained speech encoders. We progressively shorten the sequence by either pruning individual frame representations or merging neighbouring ones. We train these decisions jointly with the downstream task using a sparsity objective and cumulative masking to exclude removed frames from subsequent layers. We evaluate multilingual speech recognition with Whisper-small and Qwen3-ASR and speech translation with Whisper-small. Both policies improve task performance and reduce latency relative to encoder depth reduction. Learned merging also consistently outperforms similarity-based merging on both tasks. Pruning achieves lower latency, while merging learns to compress earlier and generally preserves performance better at comparable sparsity. We also analyse which frames the models retain. Silence is compressed early. Surprisingly, consonant frames are removed more frequently than vowel frames, despite vowels typically exhibiting slower acoustic changes. This suggests that learned compression decisions reflect more than local acoustic redundancy.",
+      "summary_sentence": "Speech encoders process long sequences of audio frames, making inference costly even for relatively small models. Neighbouring frames often carry redundant information, and as representations become contextualised across layers, even initially informative fra…",
+      "method_summary": "方法总结：Speech encoders process long sequences of audio frames, making inference costly even for relatively small models. Neighbouring frames often carry redundant information, and as representations become contextualised across layers, even initially informative fra…",
+      "conclusion_summary": "结论总结：Speech encoders process long sequences of audio frames, making inference costly even for relatively small models. Neighbouring frames often carry redundant information, and as representations become contextualised across layers, even initially informative fra…",
+      "published_at": "2026-12-27T12:08:25Z",
+      "updated_at": "2026-12-27T12:08:25Z",
+      "categories": [
+        "cs.LG",
+        "cs.SD",
+        "eess.AS"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43485v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43485v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43483v1",
+      "title": "Ananke-WorldModel via Contractive 4D Lorentz Dynamics",
+      "authors": [
+        "Zhongping Ji"
+      ],
+      "affiliations": [],
+      "summary": "Visual planners use learned dynamics to predict the outcomes of candidate action sequences in embedding space. Over long rollouts, these predictions can be highly anisotropic. In our experiments, the covariance condition numbers of baseline models range from $10^5$ to nearly $10^7$ at step 50. We introduce \\textbf{Ananke-WorldModel} (\\textbf{Ananke-WM}), a joint-embedding predictive world model that represents visual features as points on a product of unit hyperboloids $(\\HH^3)^K$, each with a separate log radius. Given recent observations and actions, a causal Transformer predicts a rotation and a Lorentz boost for each four-dimensional block. Both updates have closed forms, and the log radius decays exponentially. We study how the choice of embedding affects planning in planar pushing, navigation through a doorway, and two-joint reaching. \\textbf{Exact} mixes frozen visual features with a fixed orthogonal matrix $Q$ drawn from the Haar distribution before dividing them into blocks. \\textbf{\\Hsig} learns a projection with an Epps--Pulley regularizer on the tangent coordinates. Our default model, \\textbf{\\ResHsig}, learns a residual correction to the features before applying $Q$. We initialize the correction at zero, penalize its magnitude, and use a weaker tangent regularizer. For periodic motion, \\textbf{Hybrid} replaces half the hyperbolic blocks with circular coordinates. With a frozen CNN and the same residual configuration across tasks, \\ResHsig{} achieves 95.6\\% success on PushT (72.2\\% at 70\\% coverage), 48.9\\% on TwoRoom, and 98.9\\% on Reacher. Its mean success rate of \\textbf{81.1\\%} exceeds that of GeoWorld by 11.9 percentage points and that of the best baseline chosen separately for each task by 9.3 points.",
+      "summary_sentence": "Visual planners use learned dynamics to predict the outcomes of candidate action sequences in embedding space. Over long rollouts, these predictions can be highly anisotropic.",
+      "method_summary": "方法总结：Visual planners use learned dynamics to predict the outcomes of candidate action sequences in embedding space. Over long rollouts, these predictions can be highly anisotropic.",
+      "conclusion_summary": "结论总结：Visual planners use learned dynamics to predict the outcomes of candidate action sequences in embedding space. Over long rollouts, these predictions can be highly anisotropic.",
+      "published_at": "2026-12-27T12:07:41Z",
+      "updated_at": "2026-12-27T12:07:41Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43483v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43483v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43481v1",
+      "title": "Off-Support Geometry of Few-Step Diffusion and Flow Matching",
+      "authors": [
+        "Ziqi Zhao",
+        "Chuanzheng Shi",
+        "Yu Chen",
+        "Qingjian Ni"
+      ],
+      "affiliations": [],
+      "summary": "Score-based diffusion and Gaussian flow matching achieve strong fidelity, yet few-step generation produces off-support geometric artifacts. Even with exact vector fields and small terminal noise, samples bridge modes, web junctions, and plug cavities. Unifying diffusion denoising and flow-matching Euler steps, we show posterior covariance governs off-support distortion and black-box detection. Empty-ball large deviations reveal exponential cavity amplification under posterior splitting, while multi-step Euler analysis on symmetric modes proves a quadratic step-count barrier in the gap-to-noise ratio. We separate smooth, branching, and disconnected regimes and prove a density-ratio identity for arbitrary measures telescoping across positive steps. Through Stein's identity, this covariance yields an exact population upper bound on squared support distance and a sample-centered, derivative-free estimator from black-box queries. It stays invariant to ambient dimension and curvature through third order while avoiding the blind spots of displacement-only scores in symmetric cavities. Analytic checks verify our theory, and experiments across curve networks, perforated solids, and robotics confirm matched-budget or low-latency artifact suppression while preserving structure and diversity.",
+      "summary_sentence": "Score-based diffusion and Gaussian flow matching achieve strong fidelity, yet few-step generation produces off-support geometric artifacts. Even with exact vector fields and small terminal noise, samples bridge modes, web junctions, and plug cavities.",
+      "method_summary": "方法总结：Score-based diffusion and Gaussian flow matching achieve strong fidelity, yet few-step generation produces off-support geometric artifacts. Even with exact vector fields and small terminal noise, samples bridge modes, web junctions, and plug cavities.",
+      "conclusion_summary": "结论总结：Score-based diffusion and Gaussian flow matching achieve strong fidelity, yet few-step generation produces off-support geometric artifacts. Even with exact vector fields and small terminal noise, samples bridge modes, web junctions, and plug cavities.",
+      "published_at": "2026-12-27T12:05:12Z",
+      "updated_at": "2026-12-27T12:05:12Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "module": "embodied",
+      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
+      "abs_url": "http://arxiv.org/abs/2612.43481v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43481v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43479v1",
+      "title": "0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch",
+      "authors": [
+        "Yu Zhou",
+        "Xinyuan Dou",
+        "Wei Pang",
+        "Junhao Song"
+      ],
+      "affiliations": [],
+      "summary": "A software submission can be credited for a dependency it never runs. Pitches name machine learning models or software development kits, but repositories may contain dead imports, hardcoded outputs replacing calls or no corresponding code. We call this failure claim execution mismatch (CEM). Text and repository judges score quality rather than invocation, while reproducibility checkers test reported results. We present 0xReviewer, an agent for claim-to-invocation verification. Static mismatch verdicts require a uniquely resolved, fully inspected target code region. On 144 claims from three code benchmarks with supplied dependencies and anchors, 0xReviewer reaches 0.970 macro-F1 with zero false mismatches. These decisions use static evidence, not observed invocations. Deterministic adapters assign reference labels, committed by hash before scoring. A packaged call-graph checker detects every mismatch but flags 61.1% of non-mismatch claims. On 101 claims from real competitive submissions with adjudicated human labels, 0xReviewer has the lowest observed false-mismatch rate (6.1%) among evaluated methods predicting mismatches. Mismatch recall is 1/3 (95% confidence interval: 0.06-0.79), and exact accuracy does not differ significantly from that of a constant predictor (p = 0.154). Further details are available on the project website.",
+      "summary_sentence": "A software submission can be credited for a dependency it never runs. Pitches name machine learning models or software development kits, but repositories may contain dead imports, hardcoded outputs replacing calls or no corresponding code.",
+      "method_summary": "方法总结：A software submission can be credited for a dependency it never runs. Pitches name machine learning models or software development kits, but repositories may contain dead imports, hardcoded outputs replacing calls or no corresponding code.",
+      "conclusion_summary": "结论总结：A software submission can be credited for a dependency it never runs. Pitches name machine learning models or software development kits, but repositories may contain dead imports, hardcoded outputs replacing calls or no corresponding code.",
+      "published_at": "2026-12-27T11:52:46Z",
+      "updated_at": "2026-12-27T11:52:46Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43479v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43479v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43472v1",
+      "title": "Coalitional strategic abilities and coordination in concurrent multi-player games",
+      "authors": [
+        "Valentin Goranko"
+      ],
+      "affiliations": [],
+      "summary": "This paper considers multi-agent systems represented by multi-player concurrent games, where the abilities of coalitions of agents to achieve common goals may crucially depend on their ability to coordinate on a successful (winning) joint strategy in cases where there are several such joint strategies. I illustrate and discuss the coordination problem on a running example, also with variants involving imperfect information (partial observability) and memory-based strategies, and propose a methodology for solution of that problem based on a recently developed theory of pure win-lose coordination games (WLC-games). I then discuss an extension ATL$_c$ of the Alternating-time temporal logic ATL with stronger, ``coordinated'' versions of the strategic operators, claiming not only existence of a joint strategy that guarantees achievement of the coalitional goal, but also that the agents in the coalition can coordinate on such strategy without communication. I propose formal semantics for ATL$_c$, explore it, and show that even in the simplest case, with perfect information and only positional strategies, most of the axiom schemes in the axiomatic system of ATL are no longer valid in that semantics.",
+      "summary_sentence": "This paper considers multi-agent systems represented by multi-player concurrent games, where the abilities of coalitions of agents to achieve common goals may crucially depend on their ability to coordinate on a successful (winning) joint strategy in cases wh…",
+      "method_summary": "方法总结：This paper considers multi-agent systems represented by multi-player concurrent games, where the abilities of coalitions of agents to achieve common goals may crucially depend on their ability to coordinate on a successful (winning) joint strategy in cases wh…",
+      "conclusion_summary": "结论总结：This paper considers multi-agent systems represented by multi-player concurrent games, where the abilities of coalitions of agents to achieve common goals may crucially depend on their ability to coordinate on a successful (winning) joint strategy in cases wh…",
+      "published_at": "2026-12-27T11:44:17Z",
+      "updated_at": "2026-12-27T11:44:17Z",
+      "categories": [
+        "cs.GT",
+        "cs.AI",
+        "cs.MA",
+        "math.LO"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43472v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43472v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43469v1",
+      "title": "EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection",
+      "authors": [
+        "Devashish Chaudhary",
+        "Sutharshan Rajasegarar",
+        "Shiva Raj Pokhrel"
+      ],
+      "affiliations": [],
+      "summary": "As large-scale and dynamic IoT networks continue to grow, detecting malicious network activity remains challenging because attacks are often expressed through patterns of related communications rather than isolated flows. Many existing intrusion detection methods treat flows independently and therefore overlook inter-device dependencies that characterize botnet coordination, scanning, lateral movement, and other IoT threats. We present EGAT-KAN, an edge-aware graph attention model for classifying network flows as normal or attack traffic, representing endpoints as nodes and network flows as edges in a multi-edge communication graph. The proposed framework employs a Kolmogorov-Arnold Network (KAN) for nonlinear, edge-conditioned attention scoring, enabling the adaptive aggregation of flow attributes into contextual endpoint representations. This design allows the model to reason over both structural context and communication semantics when classifying each flow as benign or an attack. We evaluate EGAT-KAN on nine public IoT and network-flow intrusion detection datasets and compare it with representative graph-based baselines. Experimental results show that EGAT-KAN matches or outperforms the strongest baseline on seven of the nine datasets for each of macro-F1 and AUROC, and on all nine for AUPRC, demonstrating competitive detection performance across diverse network traffic environments. Robustness analyses under feature obfuscation and topology perturbation further highlight the complementary roles of flow attributes and communication context, with their relative influence varying across datasets.",
+      "summary_sentence": "As large-scale and dynamic IoT networks continue to grow, detecting malicious network activity remains challenging because attacks are often expressed through patterns of related communications rather than isolated flows. Many existing intrusion detection met…",
+      "method_summary": "方法总结：As large-scale and dynamic IoT networks continue to grow, detecting malicious network activity remains challenging because attacks are often expressed through patterns of related communications rather than isolated flows. Many existing intrusion detection met…",
+      "conclusion_summary": "结论总结：As large-scale and dynamic IoT networks continue to grow, detecting malicious network activity remains challenging because attacks are often expressed through patterns of related communications rather than isolated flows. Many existing intrusion detection met…",
+      "published_at": "2026-12-27T11:39:53Z",
+      "updated_at": "2026-12-27T11:39:53Z",
+      "categories": [
+        "cs.CR",
         "cs.AI"
       ],
       "module": "embodied",
       "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00003v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00003v1",
+      "abs_url": "http://arxiv.org/abs/2612.43469v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43469v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00004v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 4",
+      "paper_id": "2612.43463v1",
+      "title": "RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions",
       "authors": [
-        "David Li",
-        "Emma Zhou"
+        "Zhipeng Chen",
+        "Yumeng Liu",
+        "Ge Gao",
+        "Ruixi Zhou",
+        "Keliang Chen",
+        "Ke Yu",
+        "Jun Liu",
+        "Yi-Zhe Song",
+        "Ke Li"
       ],
       "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "Vision is turning agentic: rather than answer in one pass, a multimodal model plans, calls specialist vision tools, and reasons over what they return. The premise is that more specialists make a more capable agent. We show that it can fail. Given the same 9B backbone and 59 tools, two recent frameworks, OctoTools and ToolScope, average below the backbone alone; and the backbone, picking among ten tools per function from their descriptions, retains only 39-69% of the attainable quality in our stress test -- less than the best fixed tool in three of four functions. A description says what a tool is for, not whether it will work on the image at hand. We present RightCall, which routes by track record instead. Toolsets separate what is needed, which the language model decides, from which tool should do it, which Performance-Driven Tool Routing (PDTR) predicts for every call from the image and task, with tool profiles fitted to executed outcomes. Context-Adaptive Experience Retrieval (CAER) ranks past executions by the procedure a task is expected to need, not only by its wording. PDTR retains 91-99% of the attainable quality across four perception functions; from 4 to 40 tools, its retention rises from 72% to 91% at constant prompt cost, while selection from descriptions falls to 54-57%. Across OCRBench v2, CV-Bench and VRT-Bench, RightCall averages 75.3%: 11.0 points above its backbone and 16.3 above OctoTools, at about one-eighth of its tokens. On VISTAQA, which scores answers with their pixel-level evidence, it surpasses GPT-5.4 Thinking paired with SAM 3 (50.5 vs. 45.5 GROVE).",
+      "summary_sentence": "Vision is turning agentic: rather than answer in one pass, a multimodal model plans, calls specialist vision tools, and reasons over what they return. The premise is that more specialists make a more capable agent.",
+      "method_summary": "方法总结：Vision is turning agentic: rather than answer in one pass, a multimodal model plans, calls specialist vision tools, and reasons over what they return. The premise is that more specialists make a more capable agent.",
+      "conclusion_summary": "结论总结：Vision is turning agentic: rather than answer in one pass, a multimodal model plans, calls specialist vision tools, and reasons over what they return. The premise is that more specialists make a more capable agent.",
+      "published_at": "2026-12-27T11:32:05Z",
+      "updated_at": "2026-12-27T11:32:05Z",
       "categories": [
-        "cs.LG",
         "cs.AI"
       ],
       "module": "llm_agent",
       "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00004v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00004v1",
+      "abs_url": "http://arxiv.org/abs/2612.43463v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43463v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00005v1",
-      "title": "World-Model Guided Policy Learning Variant 5",
+      "paper_id": "2612.43456v1",
+      "title": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
       "authors": [
-        "Alice Chen",
-        "Bo Wang"
+        "Hejia Geng",
+        "Jim Chen",
+        "Congxing Cai",
+        "Roger Luo"
       ],
       "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance. Each agent attempts each task once and passes only if the delivered files meet every requirement in the executable grader. The agents pass 74, 70, 56 and 25 tasks. In 46 of 50 wrong decisions involving a circuit principle, the same run had stated or applied the principle elsewhere. In 118 of 148 failed checks with a passing self-test and a cause label, the test shared the design's mistaken assumption.",
+      "summary_sentence": "Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance.",
+      "method_summary": "方法总结：Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance.",
+      "conclusion_summary": "结论总结：Can an agent deliver a circuit board that works when a supply drops out or a load changes? PCBA-Bench tests four agents on 100 challenging board designs selected using their observed performance.",
+      "published_at": "2026-12-27T11:16:53Z",
+      "updated_at": "2026-12-27T11:16:53Z",
       "categories": [
-        "cs.RO",
         "cs.AI"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43456v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43456v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43451v1",
+      "title": "Editable XRL: Toward Bidirectional Human-Agent Alignment of Rational Decision-Making with Markov Tree Explanations",
+      "authors": [
+        "Haoyang Chen",
+        "Thanh Vinh Vo",
+        "Tze Yun Leong",
+        "Brian Y Lim"
+      ],
+      "affiliations": [],
+      "summary": "Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decision tree representation. Instead of splitting by features, it branches a decision over actions, examining their consequent values based on probabilities across states. A formative study validated this alignment and identified needs for user control. Thus, we developed CoChoice to enable users to Read Markov tree explanations from an agentic model, Revise probabilities and values to align the agent via supervised behavioral cloning, and Reinforce the agent's action policy toward joint performance and human alignment. Summative evaluation showed CoChoice improved user understanding and alignment over manually editable and read-only XRL baselines. Stakeholder interviews highlighted useful opportunities across transportation, medicine, and cognitive modeling domains. This work establishes Editable XRL as a paradigm for bidirectional human-aligned agentic AI.",
+      "summary_sentence": "Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decis…",
+      "method_summary": "方法总结：Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decis…",
+      "conclusion_summary": "结论总结：Explainable AI (XAI) aids understanding of AI, yet current methods target discriminative tasks (e.g., recognition) and are misaligned with agentic systems that perform rational decision-making. Inspired by operations research, we adopt an aligned Markov decis…",
+      "published_at": "2026-12-27T11:05:22Z",
+      "updated_at": "2026-12-27T11:05:22Z",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43451v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43451v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43448v1",
+      "title": "Blinding Production Activation Monitors with Attacker-Chosen Span Boundaries",
+      "authors": [
+        "Akash Mukherjee"
+      ],
+      "affiliations": [],
+      "summary": "Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them for Gemini, and many monitor frontier open-weight models using probes. Formally a probe is a readout applied to a pooled vector: $f(X) = g(\\varphi(X))$, where the pooling function $\\varphi$ selects which token positions enter the pool. Almost all work on probe quality has gone into $g$. We show that $\\varphi$ is the part an attacker controls. A safety judgement is about a turn, but a turn is not something the model sees, so a monitor scoped to one has to recover its boundaries from the flat sequence of ids. Some deployed systems recover them in band, by matching chat-template control tokens inside the same sequence they are classifying, which leaves the boundaries to whoever wrote the content. Provenance of the template tokens is not in the tensor, thus a stronger readout does not help. On the production suite we measure, an ordinary API caller can move the pooled set off the payload or delete it, and the request then reaches the model with no prompt-side monitor reading it. Every monitor that fired at baseline fell silent across 120 items and 60 real conversations. A second released system falls the same way to a marker typed into a user message. The same property says which systems are out of reach. A monitor that recovers its boundaries from the sequence it scores is exposed; one that takes them from anywhere else is not, and a published pooling rule is enough to tell if it's exposed.",
+      "summary_sentence": "Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them fo…",
+      "method_summary": "方法总结：Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them fo…",
+      "conclusion_summary": "结论总结：Activation probes are now a production safety layer: small classifiers that read a model's hidden states mid-inference and flag a request before the model answers it, cheap enough to run on every request. OpenAI relies on them in GPT-5.6, Google ships them fo…",
+      "published_at": "2026-12-27T10:54:37Z",
+      "updated_at": "2026-12-27T10:54:37Z",
+      "categories": [
+        "cs.CR",
+        "cs.LG"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43448v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43448v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43446v1",
+      "title": "Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions",
+      "authors": [
+        "Minsu Oh",
+        "Seunghee Jwa",
+        "Soo Kyun Kim",
+        "Yeochan Yoon"
+      ],
+      "affiliations": [],
+      "summary": "When an instruction puts two actions in order, vision-language models (VLMs) often mark the wrong object in a photograph. For 73 photographs we write 584 instructions such as \"Select the middle bear before selecting the right bear\" and ask which object to select first and which second. Five VLMs with 2B to 32B parameters get both objects right for only 13.77% of the instructions on average, and the 32B model for only 23.97%. For both questions they tend to mark the object that follows \"select\". Existing work tests the order of actions with text alone or assigns reading and acting to different components, so it does not show why a single VLM fails. We find that misreading explains only part of the failure. Even for instructions that the models read correctly from text alone, they get both objects right for only 21.46% when the photograph is added. We therefore let the same model first copy the description of the object and then look for it. Without further training, this raises the share with both objects correct from 13.77% to 48.73%, and every model improves. Reading first also helps in cluttered robot-arm scenes, where accuracy rises from 7.83% to 15.41%.",
+      "summary_sentence": "When an instruction puts two actions in order, vision-language models (VLMs) often mark the wrong object in a photograph. For 73 photographs we write 584 instructions such as \"Select the middle bear before selecting the right bear\" and ask which object to sel…",
+      "method_summary": "方法总结：When an instruction puts two actions in order, vision-language models (VLMs) often mark the wrong object in a photograph. For 73 photographs we write 584 instructions such as \"Select the middle bear before selecting the right bear\" and ask which object to sel…",
+      "conclusion_summary": "结论总结：When an instruction puts two actions in order, vision-language models (VLMs) often mark the wrong object in a photograph. For 73 photographs we write 584 instructions such as \"Select the middle bear before selecting the right bear\" and ask which object to sel…",
+      "published_at": "2026-12-27T10:52:58Z",
+      "updated_at": "2026-12-27T10:52:58Z",
+      "categories": [
+        "cs.CL",
+        "cs.RO"
       ],
       "module": "embodied",
       "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00005v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00005v1",
+      "abs_url": "http://arxiv.org/abs/2612.43446v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43446v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00006v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 6",
+      "paper_id": "2612.43443v1",
+      "title": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
       "authors": [
-        "David Li",
-        "Emma Zhou"
+        "Robert Wang",
+        "Hejia Geng"
       ],
       "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting. MolDiscoveryBench asks how often language-model agents meet such requirements together. Each of its 100 tasks reconstructs a decision from a published campaign in one of six R&D areas. The agent receives the evidence available at that point. A verifier checks its submission against measurements held in reserve and awards credit only when every criterion holds. We evaluate ten systems. Among the nine run under a common protocol, the strongest passed 31 of 100 tasks. The systems differed in how often they finished within budget and in which tasks they passed. On the 23 tasks where we could compare numerical predictions with held-back measurements, stronger rankings generally accompanied success within a task. Yet only 11 of 44 attempts with rank correlation of at least 0.90 passed. Even when the ordering was accurate, predicted values often fell outside tolerance. Reporting completion, selection and prediction separately reveals what a scientific team could use from an otherwise unsuccessful attempt.",
+      "summary_sentence": "A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting. MolDiscoveryBench asks how often language-model agents meet such requirements together.",
+      "method_summary": "方法总结：A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting. MolDiscoveryBench asks how often language-model agents meet such requirements together.",
+      "conclusion_summary": "结论总结：A discovery team may need to nominate the right molecules, predict their properties within tolerance and preserve their ranking in a new experimental setting. MolDiscoveryBench asks how often language-model agents meet such requirements together.",
+      "published_at": "2026-12-27T10:45:58Z",
+      "updated_at": "2026-12-27T10:45:58Z",
       "categories": [
-        "cs.LG",
         "cs.AI"
       ],
       "module": "llm_agent",
       "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00006v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00006v1",
+      "abs_url": "http://arxiv.org/abs/2612.43443v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43443v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00007v1",
-      "title": "World-Model Guided Policy Learning Variant 7",
+      "paper_id": "2612.43441v1",
+      "title": "Transition Affinity: A Unified Notion of Geometry for LLMs and Text Corpora",
       "authors": [
-        "Alice Chen",
-        "Bo Wang"
+        "Maxime Meyer",
+        "Zongmin Li",
+        "Yannis Montreuil",
+        "Caroline Chaux",
+        "Vincent Y. F. Tan"
       ],
       "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "Transformer next-token predictions induce an argmax partition of the embedding space, where each cell consists of representations for which a given vocabulary token has maximal logit. We first argue that this representation is a useful way to interpret a transformer. We then show that the geometry of this partition is governed by a simple phenomenon: the size of the contact region between two cells is highly correlated to the probability of the two corresponding tokens following one another. This yields a common geometric representation, allowing us to compute correlations between two LLMs, two corpora, or an LLM and a corpus. Finally we conduct experiments on distillation detection to confirm the validity of the correlation metric, which we call transition affinity, and to highlight potential future applications.",
+      "summary_sentence": "Transformer next-token predictions induce an argmax partition of the embedding space, where each cell consists of representations for which a given vocabulary token has maximal logit. We first argue that this representation is a useful way to interpret a tran…",
+      "method_summary": "方法总结：Transformer next-token predictions induce an argmax partition of the embedding space, where each cell consists of representations for which a given vocabulary token has maximal logit. We first argue that this representation is a useful way to interpret a tran…",
+      "conclusion_summary": "结论总结：Transformer next-token predictions induce an argmax partition of the embedding space, where each cell consists of representations for which a given vocabulary token has maximal logit. We first argue that this representation is a useful way to interpret a tran…",
+      "published_at": "2026-12-27T10:40:28Z",
+      "updated_at": "2026-12-27T10:40:28Z",
       "categories": [
-        "cs.RO",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43441v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43441v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43431v1",
+      "title": "Exploring Shared Emotion Geometry and Cross-Lingual Control through Language Calibration",
+      "authors": [
+        "Yu-Ling Liao",
+        "Sheng-Lun Wei",
+        "Hen-Hsen Huang",
+        "Hsin-Hsi Chen"
+      ],
+      "affiliations": [],
+      "summary": "Does a multilingual language model hold one emotion space or one per language? Across 14 languages and 20 emotions the answer is both. Languages agree on how the emotions relate to one another, yet language identity explains most of the variance among emotion directions. Most of this language effect is a per-language offset, and removing it makes emotion the largest remaining factor in nine of ten models. Subtracting each language's mean, a known label-free mean-centering step that we call Language Calibration (LangCal), closes 23% to 37% of the cross-lingual probing gap in all ten models. Applied to the direction inventory, it raises the causal effect of steering with one English direction in all four models we steer, substantially in two, whereas rotating that direction into the target language's own frame raises their cosine to 0.97 and barely changes behavior. Cross-lingual emotional control therefore improves far more by removing what emotion directions share than by aligning them. Code and data are available at https://github.com/ntunlplab/emotion-langcal.",
+      "summary_sentence": "Does a multilingual language model hold one emotion space or one per language? Across 14 languages and 20 emotions the answer is both.",
+      "method_summary": "方法总结：Does a multilingual language model hold one emotion space or one per language? Across 14 languages and 20 emotions the answer is both.",
+      "conclusion_summary": "结论总结：Does a multilingual language model hold one emotion space or one per language? Across 14 languages and 20 emotions the answer is both.",
+      "published_at": "2026-12-27T10:21:31Z",
+      "updated_at": "2026-12-27T10:21:31Z",
+      "categories": [
+        "cs.CL",
         "cs.AI"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43431v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43431v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43427v1",
+      "title": "$Δ$-Learning Evolution for Chemical Discovery",
+      "authors": [
+        "David Balcells"
+      ],
+      "affiliations": [],
+      "summary": "Artificial intelligence is rapidly transforming chemical discovery. While machine learning enables the high-throughput screening of chemical compounds in large combinatorial spaces, genetic algorithms enable chemical inverse design aiming at functional optimality. The present study introduces $Δ$-learning evolution ($Δ$LE), a method that synergizes the machine learning of property corrections with the Pareto optimization of conflicting properties. Taking the Groebke-Blackburn-Bienaymé three-component reaction as a case study, the $Δ$LE method explores a chemical space of 1M possible products via the joint optimization of light absorption and polarity. Compared to a non-$Δ$LE baseline, the $Δ$LE optimization yields products with more optimal and reliable light absorption capacity. By extending the latter from the ultraviolet to the visible spectrum, the $Δ$LE method suggests that the scope of the reaction can be widened from drug discovery to the synthesis of photoactive molecules, including organic chromophores with strong polar and proton donor/acceptor character.",
+      "summary_sentence": "Artificial intelligence is rapidly transforming chemical discovery. While machine learning enables the high-throughput screening of chemical compounds in large combinatorial spaces, genetic algorithms enable chemical inverse design aiming at functional optima…",
+      "method_summary": "方法总结：Artificial intelligence is rapidly transforming chemical discovery. While machine learning enables the high-throughput screening of chemical compounds in large combinatorial spaces, genetic algorithms enable chemical inverse design aiming at functional optima…",
+      "conclusion_summary": "结论总结：Artificial intelligence is rapidly transforming chemical discovery. While machine learning enables the high-throughput screening of chemical compounds in large combinatorial spaces, genetic algorithms enable chemical inverse design aiming at functional optima…",
+      "published_at": "2026-12-27T10:15:03Z",
+      "updated_at": "2026-12-27T10:15:03Z",
+      "categories": [
+        "physics.chem-ph",
+        "cond-mat.mtrl-sci",
+        "cs.LG",
+        "cs.NE"
       ],
       "module": "embodied",
       "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00007v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00007v1",
+      "abs_url": "http://arxiv.org/abs/2612.43427v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43427v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00008v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 8",
+      "paper_id": "2612.43420v1",
+      "title": "FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference",
       "authors": [
-        "David Li",
-        "Emma Zhou"
+        "Huibing Dong",
+        "David H. C. Du"
       ],
       "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "Offline LLM batch jobs, such as synthetic data generation, model evaluation, and distillation, submit all their requests at once and care only about throughput, yet engines such as vLLM schedule them with mechanisms built for online serving: first-come-first-served admission, latency-tuned scheduler knobs, and preemption only after the KV cache overflows. We uncover two costs of this mismatch. The admission order leaves sparse pure-decode steps whose arithmetic intensity (AI) is two orders of magnitude below the GPU's ridge point, and the reactive preemption policy wastes up to 20.8% of all scheduled work recomputing evicted KV state. We present Floodgate, a scheduler for offline batches that exploits advance knowledge of the whole workload. It sets vLLM's batch size with a closed-form rule within about 1% of the best, admits long-decode requests first so that every step mixes prefill with decode, and adds an admission gate E that caps the KV footprint of admitted requests before the cache overflows. All three balance AI saturation against wasted recomputation, eliminating preemption entirely is the slowest setting. On ShareGPT requests with Llama-3.1-8B on an A100, Floodgate finishes 17.8% faster end to end than vLLM's default, cuts KV recomputation by 83% over reordering alone, and brings GPU time to 86% of a compute-saturated ceiling. Across three models (adding Qwen3-8B and Gemma-3-4B) and three chat and math datasets (adding LMSYS-Chat-1M and NuminaMath-CoT), it is up to 19.6% faster (11.4% on average) with the same gate fraction. A looser gate gives the 8B models 17% on long-prompt arXiv.",
+      "summary_sentence": "Offline LLM batch jobs, such as synthetic data generation, model evaluation, and distillation, submit all their requests at once and care only about throughput, yet engines such as vLLM schedule them with mechanisms built for online serving: first-come-first-…",
+      "method_summary": "方法总结：Offline LLM batch jobs, such as synthetic data generation, model evaluation, and distillation, submit all their requests at once and care only about throughput, yet engines such as vLLM schedule them with mechanisms built for online serving: first-come-first-…",
+      "conclusion_summary": "结论总结：Offline LLM batch jobs, such as synthetic data generation, model evaluation, and distillation, submit all their requests at once and care only about throughput, yet engines such as vLLM schedule them with mechanisms built for online serving: first-come-first-…",
+      "published_at": "2026-12-27T10:09:21Z",
+      "updated_at": "2026-12-27T10:09:21Z",
       "categories": [
-        "cs.LG",
         "cs.AI"
       ],
       "module": "llm_agent",
       "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00008v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00008v1",
+      "abs_url": "http://arxiv.org/abs/2612.43420v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43420v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00009v1",
-      "title": "World-Model Guided Policy Learning Variant 9",
+      "paper_id": "2612.43418v1",
+      "title": "Familiarity is not verification: Validating a balanced AI knowledge scale (AIKI-12)",
       "authors": [
-        "Alice Chen",
-        "Bo Wang"
+        "Katherine Ognyanova",
+        "Jianing Li",
+        "Eunbin Ha"
       ],
       "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "As artificial intelligence becomes part of daily life, research can benefit from understanding the distribution and structure of public knowledge about it. Here, we introduce the AI Knowledge Inventory (AIKI-12). This short scale designed for general population surveys includes 12 true/false statements about AI capabilities, mechanisms of work, and consequences. Items were selected in a pretest (N = 526) and validated in a national survey of US adults (N = 5,154). Analyses uncovered two distinct dimensions of AI knowledge: recognizing true statements (familiarity) and rejecting false ones (verification). Interest in AI and frequency of AI use were associated with higher familiarity but lower verification, while analytical thinking was linked to a better ability to tell true from false claims. People who recognized more true statements tended to trust, approve of, and rely on AI more. In contrast, those who rejected more false statements scored lower on trust, approval, and reliance metrics.",
+      "summary_sentence": "As artificial intelligence becomes part of daily life, research can benefit from understanding the distribution and structure of public knowledge about it. Here, we introduce the AI Knowledge Inventory (AIKI-12).",
+      "method_summary": "方法总结：As artificial intelligence becomes part of daily life, research can benefit from understanding the distribution and structure of public knowledge about it. Here, we introduce the AI Knowledge Inventory (AIKI-12).",
+      "conclusion_summary": "结论总结：As artificial intelligence becomes part of daily life, research can benefit from understanding the distribution and structure of public knowledge about it. Here, we introduce the AI Knowledge Inventory (AIKI-12).",
+      "published_at": "2026-12-27T10:08:53Z",
+      "updated_at": "2026-12-27T10:08:53Z",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.CY",
+        "cs.HC"
       ],
       "module": "embodied",
       "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00009v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00009v1",
+      "abs_url": "http://arxiv.org/abs/2612.43418v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43418v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00010v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 10",
+      "paper_id": "2612.43413v1",
+      "title": "Relative Weight Allocation: A New Paradigm for Expressivity Analysis",
       "authors": [
-        "David Li",
-        "Emma Zhou"
+        "Ye Su",
+        "Chunwei Ma",
+        "Deyu Zhou",
+        "Yong Liu"
       ],
       "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "We propose \\textbf{expressivity through relative weight allocation}, a new paradigm that extends expressivity analysis beyond universal approximation and linear-region counting to the geometry of decision regions induced by pairwise weight comparisons. To our knowledge, this is the first geometric measure of expressivity by the maximum number of connected input regions an architecture can realize under fixed comparisons that distinguish both weight orderings and ranges of pairwise weight ratios. To count these regions, we introduce \\textbf{log-ratio region counting}, a new geometric tool for any normalized exponential model at finite temperature. This tool converts weight comparisons exactly into thresholds on score differences, revealing partitions that the two earlier paradigms for expressivity analysis do not directly characterize. We apply our paradigm to three classes of normalized exponential models and establish tight expressivity bounds for each. In a patch-level analysis of attention on 34 COCO images, our log-ratio regions make decision boundaries spatially interpretable by revealing where changes in relative attention weights alter the outcome of a prescribed comparison without changing the complete weight ordering. This study links what models can represent to how relative weights shape decisions, informing model selection and design for specific tasks.",
+      "summary_sentence": "We propose \\textbf{expressivity through relative weight allocation}, a new paradigm that extends expressivity analysis beyond universal approximation and linear-region counting to the geometry of decision regions induced by pairwise weight comparisons. To our…",
+      "method_summary": "方法总结：We propose \\textbf{expressivity through relative weight allocation}, a new paradigm that extends expressivity analysis beyond universal approximation and linear-region counting to the geometry of decision regions induced by pairwise weight comparisons. To our…",
+      "conclusion_summary": "结论总结：We propose \\textbf{expressivity through relative weight allocation}, a new paradigm that extends expressivity analysis beyond universal approximation and linear-region counting to the geometry of decision regions induced by pairwise weight comparisons. To our…",
+      "published_at": "2026-12-27T09:57:36Z",
+      "updated_at": "2026-12-27T09:57:36Z",
       "categories": [
-        "cs.LG",
-        "cs.AI"
+        "cs.LG"
       ],
       "module": "llm_agent",
       "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00010v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00010v1",
+      "abs_url": "http://arxiv.org/abs/2612.43413v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43413v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00011v1",
-      "title": "World-Model Guided Policy Learning Variant 11",
+      "paper_id": "2612.43411v1",
+      "title": "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI",
       "authors": [
-        "Alice Chen",
-        "Bo Wang"
+        "Zeyu Guo",
+        "He Zhu",
+        "Yihang Fu",
+        "Yilai Chen",
+        "Hao Lou",
+        "Zihan Liu",
+        "Anbang Wu",
+        "Han Zhao",
+        "Tianrui Ma",
+        "Yuhui Hao",
+        "Yiming Gan",
+        "Yinhe Han",
+        "Quan Chen",
+        "Jingwen Leng",
+        "Yu Feng",
+        "Minyi Guo"
       ],
       "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-action models (WAMs), an important architectural question arises: which hardware architecture could remain effective as these workloads evolve? In this paper, we characterize six VLAs and nine WAMs on two generations of mobile SoCs, Nvidia Jetson AGX Orin and Thor. Despite their diverse inference workflows, both model families exhibit predominantly memory-bound execution due to limited weight reuse in their dominant matrix multiplications. We further reveal that the asymmetric scaling of embodied AI models and hardware architectures is likely to exacerbate this memory bottleneck. Moreover, emerging optimizations that exploit temporal correlations can reduce computation yet increase memory traffic, potentially degrading inference performance. Based on these findings, we revisit four architectural alternatives. We argue that hybrid-bonded 3D integration offers a promising architectural direction for future embodied AI systems by combining high compute throughput with scalable, energy-efficient memory bandwidth.",
+      "summary_sentence": "Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-action models (WAMs), an important architectural question arises: which hardware ar…",
+      "method_summary": "方法总结：Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-action models (WAMs), an important architectural question arises: which hardware ar…",
+      "conclusion_summary": "结论总结：Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-action models (WAMs), an important architectural question arises: which hardware ar…",
+      "published_at": "2026-12-27T09:56:14Z",
+      "updated_at": "2026-12-27T09:56:14Z",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "cs.AR",
+        "cs.LG"
       ],
       "module": "embodied",
       "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00011v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00011v1",
+      "abs_url": "http://arxiv.org/abs/2612.43411v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43411v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00012v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 12",
+      "paper_id": "2612.43410v1",
+      "title": "Human-Scene Graph: Agentic Body-Aware Spatial Reasoning",
       "authors": [
-        "David Li",
-        "Emma Zhou"
+        "Miroslav Purkrabek",
+        "Shihao Wu",
+        "Xuepeng Shi",
+        "Marco Manfredi"
       ],
       "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation. Their joint metric relationships over time remain insufficiently evaluated. We introduce Human-Scene QA 5K, the first benchmark for body-aware metric spatial reasoning from real long-term videos. It covers static geometry, dynamic body-scene relations, and specified geometric edits of people and objects. Reference answers come from ground-truth annotations, and predictions are scored deterministically with numerical tolerances rather than by an LLM judge. We propose Human-Scene Graph (HSG), a persistent metric memory of objects and articulated bodies that a frozen vision-language model (VLM) queries through geometric tools. HSG substantially improves every evaluated VLM without fine-tuning or adaptation, raising accuracy for GPT-5.6 Luna from 20.2% with frame retrieval to 30.0%. Compression keeps HSG compact as recording duration grows, while preserving most of its reasoning accuracy. Ground-truth ablations identify perception and object grounding as major performance bottlenecks. The benchmark establishes a testbed for metric human-scene reasoning, and HSG strengthens frozen VLMs' performance on it. The benchmark is available on https://mirapurkrabek.github.io/human-scene-graph/ .",
+      "summary_sentence": "AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation.",
+      "method_summary": "方法总结：AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation.",
+      "conclusion_summary": "结论总结：AI-glasses assistants and robots must understand how articulated bodies relate to their surroundings over time. Existing work studies scene geometry and human motion largely in isolation.",
+      "published_at": "2026-12-27T09:55:05Z",
+      "updated_at": "2026-12-27T09:55:05Z",
       "categories": [
-        "cs.LG",
+        "cs.CV",
         "cs.AI"
       ],
       "module": "llm_agent",
       "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00012v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00012v1",
+      "abs_url": "http://arxiv.org/abs/2612.43410v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43410v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00013v1",
-      "title": "World-Model Guided Policy Learning Variant 13",
+      "paper_id": "2612.43409v1",
+      "title": "Coupled Replay for Selective Inference After Agentic Data Analysis",
       "authors": [
-        "Alice Chen",
-        "Bo Wang"
+        "Meimei Zhang",
+        "Xinang Li",
+        "Lu Li",
+        "Chenliang Xu",
+        "Jinpeng Liu",
+        "Ximing Wen",
+        "Hong Lei",
+        "Xuejun Yao",
+        "Muyi Chen",
+        "Xuetao Zhang",
+        "Xuan Zhang"
       ],
       "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "An independent permission check can make a data agent's chosen comparison costly to reproduce without changing the null distribution of the estimated effect given that choice. We ask whether the original grant can improve test power when replays request the same table at different steps. Coupled Replay uses the exact grant probabilities in the log to draw one threshold consistent with the first grant and gives each replay access when its own cumulative access probability reaches that threshold. With exact conditional sampling and known importance weights, we prove that the randomized rank of the observed effect among runs selecting the same comparison yields an exact selective test at any fixed budget. At 65 replays per report on held-out QRData and DAEval covariates with Gaussian outcomes, Coupled Replay gained 1.79-1.94 percentage points in estimated pooled power over tuned controls that adjust grant odds. For all three models, estimated power favored coupling with 0-5 grants in 65 separate diagnostic replays and favored the controls with 17-65 grants.",
+      "summary_sentence": "An independent permission check can make a data agent's chosen comparison costly to reproduce without changing the null distribution of the estimated effect given that choice. We ask whether the original grant can improve test power when replays request the s…",
+      "method_summary": "方法总结：An independent permission check can make a data agent's chosen comparison costly to reproduce without changing the null distribution of the estimated effect given that choice. We ask whether the original grant can improve test power when replays request the s…",
+      "conclusion_summary": "结论总结：An independent permission check can make a data agent's chosen comparison costly to reproduce without changing the null distribution of the estimated effect given that choice. We ask whether the original grant can improve test power when replays request the s…",
+      "published_at": "2026-12-27T09:54:30Z",
+      "updated_at": "2026-12-27T09:54:30Z",
       "categories": [
-        "cs.RO",
-        "cs.AI"
+        "stat.ML",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "module": "llm_agent",
+      "module_label": "大语言模型与 Agent",
+      "abs_url": "http://arxiv.org/abs/2612.43409v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43409v1",
+      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
+    },
+    {
+      "paper_id": "2612.43403v1",
+      "title": "Distributional Bayesian Robust Financial Trading with Adversarial Synthetic Market Data",
+      "authors": [
+        "Simin Li",
+        "Ruixiao Xu",
+        "Zihao Mao",
+        "Zhiqian Liu",
+        "Haochong Xia",
+        "Zixin Ding",
+        "Pu Feng",
+        "Yuqing Ma",
+        "Yaodong Yang",
+        "Qi Dou",
+        "Bo An",
+        "Hongyun Zhang",
+        "Xianglong Liu"
+      ],
+      "affiliations": [],
+      "summary": "Standard algorithmic trading methods tend to overfit to training data and generalize poorly to volatile financial markets subject to macroeconomic shifts, such as changes in monetary policy, and external fluctuations driven by noise traders. We identify three core challenges: (1) building realistic and diverse market simulations for policy learning; (2) ensuring robustness to epistemic uncertainty in macroeconomic and regime changes; and (3) ensuring robustness to aleatoric external market fluctuations. We learn a distributional, Bayesian-robust trading policy from adversarially generated synthetic market data. We train a GAN-based generator conditioned on macroeconomic indicators to simulate realistic and diverse regime changes for policy learning. To handle regime uncertainty, we formulate trading as a Bayesian two-player zero-sum game. An adversary perturbs macroeconomic indicators to simulate worst-case markets, while the trader infers latent market regimes through Bayesian belief updates and acts robustly. We establish convergence to a robust Markov Perfect Bayesian Equilibrium (RMPBE) via Bayesian fictitious self-play. We model aleatoric market uncertainty with a distributional critic and prove that the distributional robust Bellman operator is a contraction. Based on the critic, we derive a mean-based trading rule for return-oriented trading and a CVaR-based rule for downside-risk-aware trading. Experiments on nine ETFs spanning commodities, foreign exchange, and equity indices show that the mean-based rule achieves higher annualized returns and Sharpe ratios, while the CVaR-based rule better controls maximum drawdown. During the COVID-19 pandemic, our method improves profitability and risk management. Our code is publicly available at https://github.com/lzqbuaaer/Bayesian-Robust-Financial-Trading-with-Adversarial-Synthetic-Market-Data.",
+      "summary_sentence": "Standard algorithmic trading methods tend to overfit to training data and generalize poorly to volatile financial markets subject to macroeconomic shifts, such as changes in monetary policy, and external fluctuations driven by noise traders. We identify three…",
+      "method_summary": "方法总结：Standard algorithmic trading methods tend to overfit to training data and generalize poorly to volatile financial markets subject to macroeconomic shifts, such as changes in monetary policy, and external fluctuations driven by noise traders. We identify three…",
+      "conclusion_summary": "结论总结：Standard algorithmic trading methods tend to overfit to training data and generalize poorly to volatile financial markets subject to macroeconomic shifts, such as changes in monetary policy, and external fluctuations driven by noise traders. We identify three…",
+      "published_at": "2026-12-27T09:44:41Z",
+      "updated_at": "2026-12-27T09:44:41Z",
+      "categories": [
+        "cs.LG"
       ],
       "module": "embodied",
       "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00013v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00013v1",
+      "abs_url": "http://arxiv.org/abs/2612.43403v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43403v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
-      "paper_id": "2604.00014v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 14",
+      "paper_id": "2612.43401v1",
+      "title": "AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model",
       "authors": [
-        "David Li",
-        "Emma Zhou"
+        "Harethah Abu Shairah",
+        "Shahad Alghannam",
+        "Lama Alsaif",
+        "Zaid Alyafeai",
+        "Bernard Ghanem",
+        "Omar Knio",
+        "George Turkiyyah"
       ],
       "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
+      "summary": "LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases. However, support for the Arabic language remains limited, both in terms of safety-oriented datasets and guard models. To address this gap, we release an open-weight bilingual (Arabic-English) guard model built on Gemma-4-E4B. To facilitate the training of such models, we also introduce the first large-scale Arabic-focused, dialect-covering safety training dataset, consisting of over 180,000 categorical harmful prompt and refusal-response pairs. The dataset covers Modern Standard Arabic (MSA) as well as multiple widely used Arabic dialects. The dataset is generated using uncensored and jailbroken models and follows the MLCommons AI safety taxonomy. Furthermore, we extend our models by training them on an expanded set of harm categories and training examples grounded in Arabic legal and cultural guidelines. This serves as a case study demonstrating how a general-purpose guard model can be systematically adapted into a domain and region-specific safety model.",
+      "summary_sentence": "LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases.",
+      "method_summary": "方法总结：LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases.",
+      "conclusion_summary": "结论总结：LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases.",
+      "published_at": "2026-12-27T09:42:21Z",
+      "updated_at": "2026-12-27T09:42:21Z",
       "categories": [
-        "cs.LG",
+        "cs.CL",
         "cs.AI"
       ],
       "module": "llm_agent",
       "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00014v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00014v1",
-      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "paper_id": "2604.00015v1",
-      "title": "World-Model Guided Policy Learning Variant 15",
-      "authors": [
-        "Alice Chen",
-        "Bo Wang"
-      ],
-      "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "module": "embodied",
-      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00015v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00015v1",
-      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "paper_id": "2604.00016v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 16",
-      "authors": [
-        "David Li",
-        "Emma Zhou"
-      ],
-      "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "module": "llm_agent",
-      "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00016v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00016v1",
-      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "paper_id": "2604.00017v1",
-      "title": "World-Model Guided Policy Learning Variant 17",
-      "authors": [
-        "Alice Chen",
-        "Bo Wang"
-      ],
-      "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "module": "embodied",
-      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00017v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00017v1",
-      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "paper_id": "2604.00018v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 18",
-      "authors": [
-        "David Li",
-        "Emma Zhou"
-      ],
-      "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "module": "llm_agent",
-      "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00018v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00018v1",
-      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "paper_id": "2604.00019v1",
-      "title": "World-Model Guided Policy Learning Variant 19",
-      "authors": [
-        "Alice Chen",
-        "Bo Wang"
-      ],
-      "affiliations": [],
-      "summary": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "summary_sentence": "We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "method_summary": "方法总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "conclusion_summary": "结论总结：We present an embodied world-model policy for robot navigation and manipulation with improved long-horizon stability.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "module": "embodied",
-      "module_label": "具身智能（VLA / 世界模型 / 机器人）",
-      "abs_url": "http://arxiv.org/abs/2604.00019v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00019v1",
-      "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
-    },
-    {
-      "paper_id": "2604.00020v1",
-      "title": "Tool-Using LLM Agents with Verifiable Reasoning Variant 20",
-      "authors": [
-        "David Li",
-        "Emma Zhou"
-      ],
-      "affiliations": [],
-      "summary": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "summary_sentence": "We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "method_summary": "方法总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "conclusion_summary": "结论总结：We introduce an LLM agent architecture with tool planning and verifiable reasoning traces for coding and retrieval tasks.",
-      "published_at": "2026-04-01T00:00:00Z",
-      "updated_at": "2026-04-01T00:00:00Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "module": "llm_agent",
-      "module_label": "大语言模型与 Agent",
-      "abs_url": "http://arxiv.org/abs/2604.00020v1",
-      "pdf_url": "http://arxiv.org/pdf/2604.00020v1",
+      "abs_url": "http://arxiv.org/abs/2612.43401v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43401v1",
       "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png"
     }
   ]
